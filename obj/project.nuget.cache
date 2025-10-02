@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "NIFd1eDnCbc=",
+  "success": true,
+  "projectFilePath": "/Users/harmanbrar/Documents/Swag_Labs/Swag_Labs.csproj",
+  "expectedPackageFiles": [
+    "/Users/harmanbrar/.nuget/packages/microsoft.bcl.asyncinterfaces/7.0.0/microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",
+    "/Users/harmanbrar/.nuget/packages/microsoft.playwright/1.38.0/microsoft.playwright.1.38.0.nupkg.sha512",
+    "/Users/harmanbrar/.nuget/packages/system.componentmodel.annotations/5.0.0/system.componentmodel.annotations.5.0.0.nupkg.sha512",
+    "/Users/harmanbrar/.nuget/packages/system.text.encodings.web/7.0.0/system.text.encodings.web.7.0.0.nupkg.sha512",
+    "/Users/harmanbrar/.nuget/packages/system.text.json/7.0.3/system.text.json.7.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
